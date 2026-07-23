@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Stockists & Retail Locator — The Susha Wines</title>
+  <meta name="description" content="Find luxury wine boutiques, fine dining restaurants, and stockists offering The Susha Wines reserve fruit wines.">
+  
+  <link rel="stylesheet" href="css/main.css">
+  <link rel="stylesheet" href="css/components.css">
+  <link rel="stylesheet" href="css/animations.css">
+  <style>
+    .stockist-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 24px;
+      margin-top: 32px;
+    }
+    @media (max-width: 768px) {
+      .stockist-grid { grid-template-columns: 1fr; }
+    }
+    .retailer-store-card {
+      background: var(--bg-card);
+      border: 1px solid var(--bg-glass-border);
+      border-radius: var(--radius-md);
+      padding: 28px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+    .retailer-store-card:hover {
+      border-color: var(--color-gold);
+    }
+  </style>
+</head>
+<body>
+
+  <!-- STICKY HEADER -->
+  <header class="site-header scrolled">
+    <div class="container nav-container">
+      <a href="index.html" class="brand-logo">
+        <svg class="logo-symbol" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+          <circle cx="12" cy="8" r="5"/>
+          <path d="M12 13V22"/>
+          <path d="M8 22H16"/>
+          <path d="M12 3L12 1"/>
+        </svg>
+        <span class="logo-text">THE SUSHA <span>WINES</span></span>
+      </a>
+
+      <ul class="nav-links">
+        <li><a href="index.html" class="nav-link">Home</a></li>
+        <li><a href="about.html" class="nav-link">Our Heritage</a></li>
+        <li><a href="collection.html" class="nav-link">Reserve Collection</a></li>
+        <li><a href="tastings.html" class="nav-link">Book Tasting</a></li>
+        <li><a href="retailers.html" class="nav-link active">Stockists</a></li>
+        <li><a href="mixology.html" class="nav-link">Mixology</a></li>
+        <li><a href="stories.html" class="nav-link">Journal</a></li>
+      </ul>
+
+      <div class="nav-actions">
+        <a href="tastings.html" class="btn btn-primary" style="padding: 10px 24px; font-size: 0.8rem;">Book Experience</a>
+      </div>
+    </div>
+  </header>
+
+  <!-- PAGE HERO -->
+  <section class="section-padding" style="padding-top: 160px; background: radial-gradient(circle at top, var(--color-bordeaux-mid) 0%, var(--bg-primary) 100%); text-align: center;">
+    <div class="container reveal">
+      <div class="section-tag" style="justify-content: center;">Retail & Fine Dining Partners</div>
+      <h1 class="section-title">Where to Experience The Susha Wines</h1>
+      <p class="section-subtitle" style="margin: 0 auto;">Locate premier wine boutiques, 5-star hotels, and gourmet cellars stocking our allocations.</p>
+    </div>
+  </section>
+
+  <!-- LOCATOR SECTION -->
+  <section class="section-padding">
+    <div class="container">
+      <div class="reveal" style="max-width: 540px; margin: 0 auto 40px auto;">
+        <label class="form-label" style="text-align: center; display: block;">Filter Stockists By Region</label>
+        <select id="retailer-region" class="form-control" style="font-size: 1.05rem; padding: 16px;">
+          <option value="all">All Regions (India & Select Exports)</option>
+          <option value="mumbai">Mumbai & Suburbs</option>
+          <option value="nashik">Nashik Wine Country</option>
+          <option value="pune">Pune & Decca</option>
+          <option value="goa">Goa Coastal Lounges</option>
+        </select>
+      </div>
+
+      <div class="stockist-grid">
+        <!-- Store 1 -->
+        <div class="retailer-store-card reveal" data-region="mumbai">
+          <div>
+            <span style="color: var(--color-gold); font-size: 0.75rem; text-transform: uppercase; letter-spacing: 0.15em;">Boutique Cellar</span>
+            <h3 style="font-size: 1.4rem; margin: 4px 0 8px 0;">The Wine Cellar — Bandra West</h3>
+            <p style="font-size: 0.85rem;">Turner Road, Bandra West, Mumbai 400050</p>
+            <p style="font-size: 0.8rem; color: var(--color-text-dim); margin-top: 4px;">Carries: Pomegranate Reserve & Wild Jamun Cuvée</p>
+          </div>
+          <a href="#" class="btn btn-outline" style="padding: 8px 18px; font-size: 0.75rem;">Directions</a>
+        </div>
+
+        <!-- Store 2 -->
+        <div class="retailer-store-card reveal reveal-delay-1" data-region="nashik">
+          <div>
+            <span style="color: var(--color-gold); font-size: 0.75rem; text-transform: uppercase; letter-spacing: 0.15em;">Estate Tasting Room</span>
+            <h3 style="font-size: 1.4rem; margin: 4px 0 8px 0;">The Susha Wines Cellar Shop</h3>
+            <p style="font-size: 0.85rem;">Gangapur Dam Road, Nashik 422003</p>
+            <p style="font-size: 0.8rem; color: var(--color-text-dim); margin-top: 4px;">Carries: Complete Reserve Portfolio & Cellar Exclusives</p>
+          </div>
+          <a href="#" class="btn btn-outline" style="padding: 8px 18px; font-size: 0.75rem;">Directions</a>
+        </div>
+
+        <!-- Store 3 -->
+        <div class="retailer-store-card reveal" data-region="goa">
+          <div>
+            <span style="color: var(--color-gold); font-size: 0.75rem; text-transform: uppercase; letter-spacing: 0.15em;">Beachside Fine Dining</span>
+            <h3 style="font-size: 1.4rem; margin: 4px 0 8px 0;">La Maison Spirits — Anjuna</h3>
+            <p style="font-size: 0.85rem;">North Anjuna Beach Road, Goa 403509</p>
+            <p style="font-size: 0.8rem; color: var(--color-text-dim); margin-top: 4px;">Carries: Royal Strawberry Brut & Golden Mahua</p>
+          </div>
+          <a href="#" class="btn btn-outline" style="padding: 8px 18px; font-size: 0.75rem;">Directions</a>
+        </div>
+
+        <!-- Store 4 -->
+        <div class="retailer-store-card reveal reveal-delay-1" data-region="pune">
+          <div>
+            <span style="color: var(--color-gold); font-size: 0.75rem; text-transform: uppercase; letter-spacing: 0.15em;">Gourmet Market</span>
+            <h3 style="font-size: 1.4rem; margin: 4px 0 8px 0;">Koregaon Reserve Wines</h3>
+            <p style="font-size: 0.85rem;">Lane 7, Koregaon Park, Pune 411001</p>
+            <p style="font-size: 0.8rem; color: var(--color-text-dim); margin-top: 4px;">Carries: Wild Jamun Cuvée & Pomegranate Reserve</p>
+          </div>
+          <a href="#" class="btn btn-outline" style="padding: 8px 18px; font-size: 0.75rem;">Directions</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-bottom">
+        <div>© 2026 The Susha Wines. All rights reserved.</div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+  <script src="js/filters.js"></script>
+</body>
+</html>

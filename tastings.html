@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Book Vineyard Tasting & Cellar Tour — The Susha Wines</title>
+  <meta name="description" content="Book an intimate tasting room flight or cellar tour at The Susha Wines in Nashik. Experience artisanal fruit wines paired with artisanal cheeses.">
+  
+  <link rel="stylesheet" href="css/main.css">
+  <link rel="stylesheet" href="css/components.css">
+  <link rel="stylesheet" href="css/animations.css">
+</head>
+<body>
+
+  <!-- STICKY HEADER -->
+  <header class="site-header scrolled">
+    <div class="container nav-container">
+      <a href="index.html" class="brand-logo">
+        <svg class="logo-symbol" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+          <circle cx="12" cy="8" r="5"/>
+          <path d="M12 13V22"/>
+          <path d="M8 22H16"/>
+          <path d="M12 3L12 1"/>
+        </svg>
+        <span class="logo-text">THE SUSHA <span>WINES</span></span>
+      </a>
+
+      <ul class="nav-links">
+        <li><a href="index.html" class="nav-link">Home</a></li>
+        <li><a href="about.html" class="nav-link">Our Heritage</a></li>
+        <li><a href="collection.html" class="nav-link">Reserve Collection</a></li>
+        <li><a href="tastings.html" class="nav-link active">Book Tasting</a></li>
+        <li><a href="retailers.html" class="nav-link">Stockists</a></li>
+        <li><a href="mixology.html" class="nav-link">Mixology</a></li>
+        <li><a href="stories.html" class="nav-link">Journal</a></li>
+      </ul>
+
+      <div class="nav-actions">
+        <a href="tastings.html" class="btn btn-primary" style="padding: 10px 24px; font-size: 0.8rem;">Book Experience</a>
+      </div>
+    </div>
+  </header>
+
+  <!-- PAGE HERO -->
+  <section class="section-padding" style="padding-top: 160px; background: radial-gradient(circle at top, var(--color-bordeaux-mid) 0%, var(--bg-primary) 100%); text-align: center;">
+    <div class="container reveal">
+      <div class="section-tag" style="justify-content: center;">Estate Experiences</div>
+      <h1 class="section-title">Book Your Cellar Tasting</h1>
+      <p class="section-subtitle" style="margin: 0 auto;">Immerse your senses in our oak-barrel aging cellars and serene orchard terraces in Nashik Valley.</p>
+    </div>
+  </section>
+
+  <!-- BOOKING SECTION -->
+  <section class="section-padding">
+    <div class="container heritage-grid">
+      <!-- Left side: Experience Descriptions -->
+      <div class="reveal">
+        <div style="background: var(--bg-card); padding: 32px; border-radius: var(--radius-lg); border: 1px solid var(--bg-glass-border); margin-bottom: 24px;">
+          <h3 style="font-size: 1.6rem; color: var(--color-gold); margin-bottom: 12px;">1. Estate Flight & Charcuterie</h3>
+          <p style="margin-bottom: 12px; font-size: 0.95rem;">Sample 4 signature fruit & botanical wines alongside curated artisanal goat cheeses, dark cacao, and orchard preserves. (60 Mins)</p>
+          <strong style="color: var(--color-text-main); font-size: 1.1rem;">$45 USD / Guest</strong>
+        </div>
+
+        <div style="background: var(--bg-card); padding: 32px; border-radius: var(--radius-lg); border: 1px solid var(--bg-glass-border); margin-bottom: 24px;">
+          <h3 style="font-size: 1.6rem; color: var(--color-gold); margin-bottom: 12px;">2. Cellar Sommelier Masterclass</h3>
+          <p style="margin-bottom: 12px; font-size: 0.95rem;">Guided barrel sampling by our Head Winemaker, barrel room tour, and tasting of rare vintage reserve allocations. (90 Mins)</p>
+          <strong style="color: var(--color-text-main); font-size: 1.1rem;">$85 USD / Guest</strong>
+        </div>
+
+        <div style="background: var(--bg-card); padding: 32px; border-radius: var(--radius-lg); border: 1px solid var(--bg-glass-border);">
+          <h3 style="font-size: 1.6rem; color: var(--color-gold); margin-bottom: 12px;">3. Sunset Orchard Picnic</h3>
+          <p style="margin-bottom: 12px; font-size: 0.95rem;">Private basket with chilled Brut Sparkler, gourmet charcuterie, and scenic seating in our high-altitude pomegranate grove.</p>
+          <strong style="color: var(--color-text-main); font-size: 1.1rem;">$120 USD / Guest</strong>
+        </div>
+      </div>
+
+      <!-- Right side: Reservation Widget Form -->
+      <div class="reveal reveal-delay-1">
+        <form id="tasting-booking-form" class="booking-card">
+          <h2 style="font-size: 2rem; margin-bottom: 24px;">Reserve Your Slot</h2>
+
+          <div class="form-group">
+            <label class="form-label" for="booking-package">Select Experience</label>
+            <select id="booking-package" class="form-control">
+              <option value="estate-flight">Estate Flight & Charcuterie ($45/person)</option>
+              <option value="sommelier-masterclass">Cellar Sommelier Masterclass ($85/person)</option>
+              <option value="sunset-picnic">Sunset Orchard Picnic ($120/person)</option>
+            </select>
+          </div>
+
+          <div class="form-group">
+            <label class="form-label" for="booking-guests">Number of Guests</label>
+            <input type="number" id="booking-guests" class="form-control" value="2" min="1" max="12">
+          </div>
+
+          <div class="form-group">
+            <label class="form-label" for="booking-date">Select Date</label>
+            <input type="date" id="booking-date" class="form-control" required>
+          </div>
+
+          <div class="form-group">
+            <label class="form-label">Preferred Time Slot</label>
+            <select class="form-control">
+              <option>11:30 AM (Morning Flight)</option>
+              <option>03:00 PM (Afternoon Cellar Tour)</option>
+              <option>05:30 PM (Sunset Tasting)</option>
+            </select>
+          </div>
+
+          <div style="margin: 24px 0; padding-top: 16px; border-top: 1px solid rgba(255,255,255,0.1); display: flex; justify-content: space-between; align-items: center;">
+            <span style="font-size: 1rem; text-transform: uppercase; letter-spacing: 0.1em; color: var(--color-text-muted);">Estimated Total:</span>
+            <span id="booking-total" style="font-family: var(--font-serif); font-size: 2rem; color: var(--color-gold);">$90 USD</span>
+          </div>
+
+          <button type="submit" class="btn btn-primary" style="width: 100%;">Confirm Tasting Reservation</button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-bottom">
+        <div>© 2026 The Susha Wines. All rights reserved.</div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+  <script src="js/booking.js"></script>
+</body>
+</html>

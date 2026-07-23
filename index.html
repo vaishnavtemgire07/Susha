@@ -1,0 +1,297 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Susha Wines — Artisanal Fruit & Botanical Reserve Wines</title>
+  <meta name="description" content="The Susha Wines is a luxury craft winery in Nashik, pioneering residue-free pomegranate, wild mahua blossom, and jamun reserve wines.">
+  
+  <link rel="stylesheet" href="css/main.css">
+  <link rel="stylesheet" href="css/components.css">
+  <link rel="stylesheet" href="css/animations.css">
+</head>
+<body>
+
+  <!-- 1. AGE VERIFICATION MODAL -->
+  <div id="age-verification-modal" class="age-modal">
+    <div class="age-modal-bg"></div>
+    <div class="age-card">
+      <div class="age-crest">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+          <path d="M12 2L15 8H9L12 2Z"/>
+          <path d="M8 8C8 12 12 14 12 14C12 14 16 12 16 8"/>
+          <path d="M12 14V21"/>
+          <path d="M9 21H15"/>
+        </svg>
+      </div>
+      <div class="age-brand-sub">The Susha Wines — Est. 1999</div>
+      <h2>Welcome to The Susha Wines</h2>
+      <p>This website contains curated content on artisanal fruit wines. Please confirm you are of legal drinking age in your region to enter.</p>
+      <div class="age-actions">
+        <button id="age-yes" class="btn btn-primary">Yes, I am 21+</button>
+        <button id="age-no" class="btn btn-glass">Exit</button>
+      </div>
+      <div class="age-disclaimer">By entering, you agree to our Terms of Use and Privacy Policy. Drink Responsibly.</div>
+    </div>
+  </div>
+
+  <!-- 2. STICKY HEADER NAV -->
+  <header class="site-header">
+    <div class="container nav-container">
+      <a href="index.html" class="brand-logo">
+        <svg class="logo-symbol" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+          <circle cx="12" cy="8" r="5"/>
+          <path d="M12 13V22"/>
+          <path d="M8 22H16"/>
+          <path d="M12 3L12 1"/>
+        </svg>
+        <span class="logo-text">THE SUSHA <span>WINES</span></span>
+      </a>
+
+      <ul class="nav-links">
+        <li><a href="index.html" class="nav-link active">Home</a></li>
+        <li><a href="about.html" class="nav-link">Our Heritage</a></li>
+        <li><a href="collection.html" class="nav-link">Reserve Collection</a></li>
+        <li><a href="tastings.html" class="nav-link">Book Tasting</a></li>
+        <li><a href="retailers.html" class="nav-link">Stockists</a></li>
+        <li><a href="mixology.html" class="nav-link">Mixology</a></li>
+        <li><a href="stories.html" class="nav-link">Journal</a></li>
+      </ul>
+
+      <div class="nav-actions">
+        <a href="tastings.html" class="btn btn-primary" style="padding: 10px 24px; font-size: 0.8rem;">Book Experience</a>
+        <button id="mobile-toggle" class="mobile-toggle" aria-label="Toggle Menu">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <line x1="3" y1="6" x2="21" y2="6"/>
+            <line x1="3" y1="12" x2="21" y2="12"/>
+            <line x1="3" y1="18" x2="21" y2="18"/>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- MOBILE DRAWER -->
+  <div id="mobile-drawer" class="mobile-drawer">
+    <div class="drawer-header">
+      <span class="logo-text">THE SUSHA <span>WINES</span></span>
+      <button id="drawer-close" class="drawer-close">
+        <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+          <line x1="18" y1="6" x2="6" y2="18"/>
+          <line x1="6" y1="6" x2="18" y2="18"/>
+        </svg>
+      </button>
+    </div>
+    <ul class="drawer-links">
+      <li><a href="index.html" class="drawer-link">Home</a></li>
+      <li><a href="about.html" class="drawer-link">Our Heritage</a></li>
+      <li><a href="collection.html" class="drawer-link">Reserve Collection</a></li>
+      <li><a href="tastings.html" class="drawer-link">Book Tasting</a></li>
+      <li><a href="retailers.html" class="drawer-link">Stockists</a></li>
+      <li><a href="mixology.html" class="drawer-link">Mixology</a></li>
+      <li><a href="stories.html" class="drawer-link">Journal & News</a></li>
+      <li><a href="contact.html" class="drawer-link">Contact Us</a></li>
+    </ul>
+  </div>
+
+  <!-- 3. HERO SECTION -->
+  <section class="hero-section">
+    <div class="hero-bg-wrapper">
+      <img src="images/hero_vineyard.png" alt="The Susha Wines Vineyard Sunset" class="hero-bg-img">
+      <div class="hero-overlay-gradient"></div>
+    </div>
+
+    <div class="hero-content reveal">
+      <div class="hero-eyebrow">Artisanal Fruit & Botanical Winemaking</div>
+      <h1 class="hero-title">Pure Terroir.<br><span class="text-gold-gradient">Uncompromised Craft.</span></h1>
+      <p class="hero-description">For over 25 years, our estate grown residue-free fruit was exported worldwide. Today, we slow-ferment our finest pomegranate, wild mahua, and jamun into world-class reserve wines.</p>
+      <div class="hero-ctas">
+        <a href="collection.html" class="btn btn-primary">Explore Reserve Wines</a>
+        <a href="tastings.html" class="btn btn-outline">Visit Estate Cellar</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- 4. HERITAGE STORY SECTION -->
+  <section class="section-padding" style="background: var(--bg-secondary);">
+    <div class="container heritage-grid">
+      <div class="heritage-visual reveal">
+        <img src="images/tasting_room.png" alt="The Susha Wines Heritage Tasting Cellar" class="heritage-img-main">
+        <div class="heritage-floating-badge float-element">
+          <div class="badge-year">25+</div>
+          <div class="badge-text">Years of Fruit<br>Farming Excellence</div>
+        </div>
+      </div>
+
+      <div class="heritage-content reveal reveal-delay-1">
+        <div class="section-tag">Orchard Roots & Terroir</div>
+        <h2 class="section-title">We grew the world’s finest fruit.<br>Then we bottled it.</h2>
+        <p style="margin-bottom: 20px;">Founded in Nashik’s microclimate valley, The Susha Wines pioneered residue-free fruit agriculture for global export to Switzerland, the UK, and Dubai. But the secret stayed home: our richest, harvest-select fruit had a deeper calling.</p>
+        <p style="margin-bottom: 32px;">By combining slow temperature control, indigenous wild yeasts, and oak aging, we produce fruit and botanical wines with unparalleled elegance, velvet tannins, and rich aromatic depth.</p>
+        <a href="about.html" class="btn btn-outline">Discover Our Philosophy →</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- 5. INTERACTIVE RESERVE SLIDER SECTION -->
+  <section class="section-padding">
+    <div class="container">
+      <div class="reveal" style="text-align: center; margin-bottom: 60px;">
+        <div class="section-tag" style="justify-content: center;">Signature Portfolio</div>
+        <h2 class="section-title">Explore Our Reserve Collection</h2>
+        <p class="section-subtitle" style="margin: 0 auto;">Each vintage tells the story of single-origin Indian orchards, crafted without artificial flavors, colors, or compromise.</p>
+      </div>
+
+      <div id="wine-showcase" class="wine-showcase-card reveal">
+        <div class="wine-bottle-container">
+          <img src="images/bottle_pomegranate.png" alt="Pomegranate Reserve Wine" class="wine-bottle-img">
+        </div>
+
+        <div class="wine-details">
+          <span class="wine-collection" style="color: var(--color-gold); font-size: 0.85rem; letter-spacing: 0.2em; text-transform: uppercase;">Grand Reserve 2023</span>
+          <h3 class="wine-name" style="font-size: 2.8rem; margin: 8px 0 16px 0;">Pomegranate Reserve Cuvée</h3>
+          <p class="wine-description" style="margin-bottom: 24px;">Crafted exclusively from hand-selected, residue-free pomegranates grown in our Nashik orchards. Aged 14 months in French oak barrels to reveal rich ruby layers of dark berries, velvet tannin structure, and a lingering cocoa finish.</p>
+          
+          <div class="wine-specs-grid">
+            <div class="spec-item">
+              <div class="spec-value spec-abv">12.5%</div>
+              <div class="spec-label">Alcohol / Vol</div>
+            </div>
+            <div class="spec-item">
+              <div class="spec-value spec-vintage">2023</div>
+              <div class="spec-label">Vintage</div>
+            </div>
+            <div class="spec-item">
+              <div class="spec-value spec-sweetness">Dry Rosé</div>
+              <div class="spec-label">Style</div>
+            </div>
+          </div>
+
+          <div style="margin-bottom: 32px;">
+            <strong style="color: var(--color-gold); font-size: 0.9rem; text-transform: uppercase; letter-spacing: 0.1em; display: block; margin-bottom: 6px;">Aroma Profile:</strong>
+            <span class="wine-aroma" style="color: var(--color-text-muted); font-style: italic;">Crushed Pomegranate, Black Currant, Toasted Oak</span>
+          </div>
+
+          <div style="display: flex; gap: 16px; align-items: center; flex-wrap: wrap;">
+            <a href="collection.html" class="btn btn-primary">View Full Specs</a>
+            <div style="display: flex; gap: 12px; align-items: center;">
+              <button class="btn btn-glass prev-wine" style="padding: 12px 18px;" aria-label="Previous Wine">‹</button>
+              <div class="wine-dots" style="display: flex; gap: 8px;"></div>
+              <button class="btn btn-glass next-wine" style="padding: 12px 18px;" aria-label="Next Wine">›</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 6. JOURNEY IN NUMBERS (ANIMATED STATS) -->
+  <section class="section-padding" style="background: var(--color-bordeaux-dark); border-top: 1px solid var(--bg-glass-border); border-bottom: 1px solid var(--bg-glass-border);">
+    <div class="container">
+      <div class="reveal" style="text-align: center; margin-bottom: 60px;">
+        <div class="section-tag" style="justify-content: center;">Purity & Scale</div>
+        <h2 class="section-title">Our Heritage in Figures</h2>
+      </div>
+
+      <div class="stats-grid">
+        <div class="stat-box reveal">
+          <div class="stat-num" data-count="150" data-suffix="+">0</div>
+          <div style="font-weight: 600; color: var(--color-text-main); margin-bottom: 8px;">Acres of Orchards</div>
+          <p style="font-size: 0.85rem;">Residue-free estate farmland in Nashik valley.</p>
+        </div>
+
+        <div class="stat-box reveal reveal-delay-1">
+          <div class="stat-num" data-count="120" data-suffix="k+">0</div>
+          <div style="font-weight: 600; color: var(--color-text-main); margin-bottom: 8px;">Hand-Crafted Bottles</div>
+          <p style="font-size: 0.85rem;">Fermented in controlled small artisanal batches.</p>
+        </div>
+
+        <div class="stat-box reveal reveal-delay-2">
+          <div class="stat-num" data-count="6" data-suffix=" Vintages">0</div>
+          <div style="font-weight: 600; color: var(--color-text-main); margin-bottom: 8px;">Signature Labels</div>
+          <p style="font-size: 0.85rem;">Pomegranate, Jamun, Mahua, Strawberry & Mulberry.</p>
+        </div>
+
+        <div class="stat-box reveal reveal-delay-3">
+          <div class="stat-num" data-count="45" data-suffix="+">0</div>
+          <div style="font-weight: 600; color: var(--color-text-main); margin-bottom: 8px;">Luxury Stockists</div>
+          <p style="font-size: 0.85rem;">Available across top boutique lounges & fine dining.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 7. MIXOLOGY & CULINARY HIGHLIGHT -->
+  <section class="section-padding">
+    <div class="container heritage-grid">
+      <div class="heritage-content reveal">
+        <div class="section-tag">Craft Mixology & Pairings</div>
+        <h2 class="section-title">Elevate Your Tasting Notes</h2>
+        <p style="margin-bottom: 24px;">Because of our fruit wines' natural acidity and dense botanical aromatics, top mixologists craft award-winning cocktails using The Susha Reserve wines as complex spirit bases.</p>
+        <div style="background: var(--bg-card); padding: 24px; border-radius: var(--radius-md); border-left: 3px solid var(--color-gold); margin-bottom: 32px;">
+          <h4 style="color: var(--color-gold); font-size: 1.2rem; margin-bottom: 8px;">Featured Cocktail: The Velvet Orchard Spritz</h4>
+          <p style="font-size: 0.95rem;">Wild Jamun Cuvée, artisanal tonic, fresh rosemary sprig, and a splash of sparkling mineral water over hand-cut ice.</p>
+        </div>
+        <a href="mixology.html" class="btn btn-primary">Explore Recipe Journal →</a>
+      </div>
+
+      <div class="heritage-visual reveal reveal-delay-1">
+        <img src="images/cocktail_signature.png" alt="The Susha Wines Cocktail Mixology" class="heritage-img-main">
+      </div>
+    </div>
+  </section>
+
+  <!-- 8. FOOTER -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <a href="index.html" class="brand-logo">
+            <span class="logo-text">THE SUSHA <span>WINES</span></span>
+          </a>
+          <p>Artisanal fruit & botanical winemaking crafted with time, tradition, and 25 years of orchard agricultural heritage.</p>
+        </div>
+
+        <div>
+          <h4 class="footer-heading">Navigation</h4>
+          <ul class="footer-links">
+            <li><a href="about.html" class="footer-link">Our Heritage</a></li>
+            <li><a href="collection.html" class="footer-link">Reserve Collection</a></li>
+            <li><a href="tastings.html" class="footer-link">Tasting Room</a></li>
+            <li><a href="retailers.html" class="footer-link">Stockists Locator</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h4 class="footer-heading">Experience</h4>
+          <ul class="footer-links">
+            <li><a href="mixology.html" class="footer-link">Mixology Guide</a></li>
+            <li><a href="stories.html" class="footer-link">Orchard Journal</a></li>
+            <li><a href="contact.html" class="footer-link">Contact Winery</a></li>
+            <li><a href="contact.html" class="footer-link">FAQ</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h4 class="footer-heading">Estate Location</h4>
+          <p style="font-size: 0.9rem; margin-bottom: 12px;">The Susha Wines Orchards & Winery<br>Nashik Wine Valley, Maharashtra 422003</p>
+          <p style="font-size: 0.9rem; color: var(--color-gold);">concierge@sushawines.com</p>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <div>© 2026 The Susha Wines. All rights reserved. Please enjoy responsibly.</div>
+        <div style="display: flex; gap: 24px;">
+          <a href="#" class="footer-link">Privacy Policy</a>
+          <a href="#" class="footer-link">Terms of Service</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- JS SCRIPTS -->
+  <script src="js/age-gate.js"></script>
+  <script src="js/main.js"></script>
+  <script src="js/slider.js"></script>
+</body>
+</html>

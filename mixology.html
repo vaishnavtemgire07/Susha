@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Craft Mixology & Culinary Pairings — The Susha Wines</title>
+  <meta name="description" content="Explore artisanal cocktail recipes and culinary pairing guides featuring The Susha Wines fruit and botanical reserve wines.">
+  
+  <link rel="stylesheet" href="css/main.css">
+  <link rel="stylesheet" href="css/components.css">
+  <link rel="stylesheet" href="css/animations.css">
+  <style>
+    .recipe-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 32px;
+      margin-top: 40px;
+    }
+    @media (max-width: 768px) {
+      .recipe-grid { grid-template-columns: 1fr; }
+    }
+    .cocktail-recipe-card {
+      background: var(--bg-card);
+      border: 1px solid var(--bg-glass-border);
+      border-radius: var(--radius-lg);
+      padding: 32px;
+      transition: border-color var(--transition-fast);
+    }
+    .cocktail-recipe-card:hover {
+      border-color: var(--color-gold);
+    }
+  </style>
+</head>
+<body>
+
+  <!-- STICKY HEADER -->
+  <header class="site-header scrolled">
+    <div class="container nav-container">
+      <a href="index.html" class="brand-logo">
+        <svg class="logo-symbol" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+          <circle cx="12" cy="8" r="5"/>
+          <path d="M12 13V22"/>
+          <path d="M8 22H16"/>
+          <path d="M12 3L12 1"/>
+        </svg>
+        <span class="logo-text">THE SUSHA <span>WINES</span></span>
+      </a>
+
+      <ul class="nav-links">
+        <li><a href="index.html" class="nav-link">Home</a></li>
+        <li><a href="about.html" class="nav-link">Our Heritage</a></li>
+        <li><a href="collection.html" class="nav-link">Reserve Collection</a></li>
+        <li><a href="tastings.html" class="nav-link">Book Tasting</a></li>
+        <li><a href="retailers.html" class="nav-link">Stockists</a></li>
+        <li><a href="mixology.html" class="nav-link active">Mixology</a></li>
+        <li><a href="stories.html" class="nav-link">Journal</a></li>
+      </ul>
+
+      <div class="nav-actions">
+        <a href="tastings.html" class="btn btn-primary" style="padding: 10px 24px; font-size: 0.8rem;">Book Experience</a>
+      </div>
+    </div>
+  </header>
+
+  <!-- PAGE HERO -->
+  <section class="section-padding" style="padding-top: 160px; background: radial-gradient(circle at top, var(--color-bordeaux-mid) 0%, var(--bg-primary) 100%); text-align: center;">
+    <div class="container reveal">
+      <div class="section-tag" style="justify-content: center;">Mixology & Pairings</div>
+      <h1 class="section-title">The Art of Fruit Wine Cocktails</h1>
+      <p class="section-subtitle" style="margin: 0 auto;">Discover signature aperitifs, digestifs, and culinary pairing menus curated by master sommelier advisors.</p>
+    </div>
+  </section>
+
+  <!-- RECIPES SECTION -->
+  <section class="section-padding">
+    <div class="container">
+      <div class="reveal" style="max-width: 500px; margin: 0 auto;">
+        <input type="text" id="cocktail-search" class="form-control" placeholder="🔍 Search by wine base or ingredient (e.g. Jamun, Rosemary, Tonic)...">
+      </div>
+
+      <div class="recipe-grid">
+        <!-- Recipe 1 -->
+        <div class="cocktail-recipe-card reveal">
+          <span style="color: var(--color-gold); font-size: 0.75rem; text-transform: uppercase; letter-spacing: 0.15em;">Signature Aperitif</span>
+          <h3 style="font-size: 1.8rem; margin: 8px 0 16px 0;">The Velvet Orchard Spritz</h3>
+          <p style="font-size: 0.9rem; margin-bottom: 16px;">A dark, effervescent spritz with deep forest berry aromatics.</p>
+          
+          <div style="background: rgba(15,7,14,0.5); padding: 16px; border-radius: var(--radius-sm); margin-bottom: 16px;">
+            <strong style="color: var(--color-gold); font-size: 0.85rem; text-transform: uppercase;">Ingredients:</strong>
+            <ul style="margin-top: 8px; margin-left: 20px; font-size: 0.85rem; color: var(--color-text-muted);">
+              <li>60ml Wild Jamun Cuvée</li>
+              <li>30ml Artisanal Tonic Water</li>
+              <li>15ml Fresh Lemon Juice</li>
+              <li>Garnish: Fresh Rosemary Sprig & Blackberries</li>
+            </ul>
+          </div>
+        </div>
+
+        <!-- Recipe 2 -->
+        <div class="cocktail-recipe-card reveal reveal-delay-1">
+          <span style="color: var(--color-gold); font-size: 0.75rem; text-transform: uppercase; letter-spacing: 0.15em;">Botanical Nightcap</span>
+          <h3 style="font-size: 1.8rem; margin: 8px 0 16px 0;">Golden Mahua Honey Old Fashioned</h3>
+          <p style="font-size: 0.9rem; margin-bottom: 16px;">A warm, honey-forward twist on a classic cocktail using wild forest blossom wine.</p>
+          
+          <div style="background: rgba(15,7,14,0.5); padding: 16px; border-radius: var(--radius-sm); margin-bottom: 16px;">
+            <strong style="color: var(--color-gold); font-size: 0.85rem; text-transform: uppercase;">Ingredients:</strong>
+            <ul style="margin-top: 8px; margin-left: 20px; font-size: 0.85rem; color: var(--color-text-muted);">
+              <li>75ml Golden Mahua Botanical Wine</li>
+              <li>10ml Raw Wild Honey Syrup</li>
+              <li>2 dashes Orange Bitters</li>
+              <li>Garnish: Expressed Orange Peel</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-bottom">
+        <div>© 2026 The Susha Wines. All rights reserved.</div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+  <script src="js/filters.js"></script>
+</body>
+</html>

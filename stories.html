@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Orchard Journal & Vintage Stories — The Susha Wines</title>
+  <meta name="description" content="Read vintage harvest updates, winemaking insights, and terroir notes from the winemakers at The Susha Wines.">
+  
+  <link rel="stylesheet" href="css/main.css">
+  <link rel="stylesheet" href="css/components.css">
+  <link rel="stylesheet" href="css/animations.css">
+  <style>
+    .story-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 32px;
+    }
+    @media (max-width: 992px) {
+      .story-grid { grid-template-columns: repeat(2, 1fr); }
+    }
+    @media (max-width: 576px) {
+      .story-grid { grid-template-columns: 1fr; }
+    }
+    .story-card {
+      background: var(--bg-card);
+      border: 1px solid var(--bg-glass-border);
+      border-radius: var(--radius-lg);
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+    .story-card:hover {
+      border-color: var(--color-gold);
+    }
+    .story-img {
+      width: 100%;
+      height: 200px;
+      object-fit: cover;
+    }
+    .story-content {
+      padding: 24px;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- STICKY HEADER -->
+  <header class="site-header scrolled">
+    <div class="container nav-container">
+      <a href="index.html" class="brand-logo">
+        <svg class="logo-symbol" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+          <circle cx="12" cy="8" r="5"/>
+          <path d="M12 13V22"/>
+          <path d="M8 22H16"/>
+          <path d="M12 3L12 1"/>
+        </svg>
+        <span class="logo-text">THE SUSHA <span>WINES</span></span>
+      </a>
+
+      <ul class="nav-links">
+        <li><a href="index.html" class="nav-link">Home</a></li>
+        <li><a href="about.html" class="nav-link">Our Heritage</a></li>
+        <li><a href="collection.html" class="nav-link">Reserve Collection</a></li>
+        <li><a href="tastings.html" class="nav-link">Book Tasting</a></li>
+        <li><a href="retailers.html" class="nav-link">Stockists</a></li>
+        <li><a href="mixology.html" class="nav-link">Mixology</a></li>
+        <li><a href="stories.html" class="nav-link active">Journal</a></li>
+      </ul>
+
+      <div class="nav-actions">
+        <a href="tastings.html" class="btn btn-primary" style="padding: 10px 24px; font-size: 0.8rem;">Book Experience</a>
+      </div>
+    </div>
+  </header>
+
+  <!-- PAGE HERO -->
+  <section class="section-padding" style="padding-top: 160px; background: radial-gradient(circle at top, var(--color-bordeaux-mid) 0%, var(--bg-primary) 100%); text-align: center;">
+    <div class="container reveal">
+      <div class="section-tag" style="justify-content: center;">Orchard Journal</div>
+      <h1 class="section-title">Stories From The Estate</h1>
+      <p class="section-subtitle" style="margin: 0 auto;">Harvest chronicles, terroir notes, and deep dives into botanical winemaking.</p>
+    </div>
+  </section>
+
+  <!-- STORIES GRID -->
+  <section class="section-padding">
+    <div class="container">
+      <div class="story-grid">
+        <!-- Story 1 -->
+        <div class="story-card reveal">
+          <img src="images/hero_vineyard.png" alt="Pomegranate Harvest" class="story-img">
+          <div class="story-content">
+            <span style="color: var(--color-gold); font-size: 0.75rem; text-transform: uppercase;">OCTOBER 2025 • TERROIR</span>
+            <h3 style="font-size: 1.4rem; margin: 8px 0 12px 0;">Why Residue-Free Farming Defines Wine Tannins</h3>
+            <p style="font-size: 0.85rem; margin-bottom: 20px;">Most fruit winemakers buy commercial juice. Here is why harvesting directly from our residue-free Nashik orchards transforms structure.</p>
+            <a href="#" style="color: var(--color-gold); font-size: 0.85rem; font-weight: 600;" onclick="alert('Full story coming soon in next vintage journal issue!')">Read Journal Entry →</a>
+          </div>
+        </div>
+
+        <!-- Story 2 -->
+        <div class="story-card reveal reveal-delay-1">
+          <img src="images/tasting_room.png" alt="Oak Barrel Aging" class="story-img">
+          <div class="story-content">
+            <span style="color: var(--color-gold); font-size: 0.75rem; text-transform: uppercase;">SEPTEMBER 2025 • WINEMAKING</span>
+            <h3 style="font-size: 1.4rem; margin: 8px 0 12px 0;">The Alchemy of French Oak & Fruit Fermentation</h3>
+            <p style="font-size: 0.85rem; margin-bottom: 20px;">How 14 months in medium-toast French oak barrel casks softens natural fruit acidity while introducing cocoa notes.</p>
+            <a href="#" style="color: var(--color-gold); font-size: 0.85rem; font-weight: 600;" onclick="alert('Full story coming soon in next vintage journal issue!')">Read Journal Entry →</a>
+          </div>
+        </div>
+
+        <!-- Story 3 -->
+        <div class="story-card reveal reveal-delay-2">
+          <img src="images/cocktail_signature.png" alt="Wild Mahua Blossom" class="story-img">
+          <div class="story-content">
+            <span style="color: var(--color-gold); font-size: 0.75rem; text-transform: uppercase;">AUGUST 2025 • HERITAGE</span>
+            <h3 style="font-size: 1.4rem; margin: 8px 0 12px 0;">Preserving Tribal Mahua Harvesting Traditions</h3>
+            <p style="font-size: 0.85rem; margin-bottom: 20px;">Partnering sustainably with indigenous forest communities to ethically harvest wild golden mahua blossoms.</p>
+            <a href="#" style="color: var(--color-gold); font-size: 0.85rem; font-weight: 600;" onclick="alert('Full story coming soon in next vintage journal issue!')">Read Journal Entry →</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-bottom">
+        <div>© 2026 The Susha Wines. All rights reserved.</div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

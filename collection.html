@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Reserve Collection — The Susha Wines</title>
+  <meta name="description" content="Browse our luxury collection of artisanal fruit and botanical reserve wines, including Pomegranate Reserve, Wild Jamun Cuvée, and Golden Mahua Botanical.">
+  
+  <link rel="stylesheet" href="css/main.css">
+  <link rel="stylesheet" href="css/components.css">
+  <link rel="stylesheet" href="css/animations.css">
+  <style>
+    .collection-tabs {
+      display: flex;
+      justify-content: center;
+      gap: 16px;
+      margin-bottom: 48px;
+      flex-wrap: wrap;
+    }
+    .collection-tab-btn {
+      padding: 12px 28px;
+      border-radius: var(--radius-full);
+      background: var(--bg-card);
+      border: 1px solid var(--bg-glass-border);
+      color: var(--color-text-muted);
+      cursor: pointer;
+      font-size: 0.9rem;
+      text-transform: uppercase;
+      letter-spacing: 0.1em;
+      transition: all var(--transition-fast);
+    }
+    .collection-tab-btn.active, .collection-tab-btn:hover {
+      background: var(--color-gold);
+      color: var(--bg-primary);
+      border-color: var(--color-gold);
+    }
+    .wine-catalog-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 32px;
+    }
+    @media (max-width: 992px) {
+      .wine-catalog-grid { grid-template-columns: repeat(2, 1fr); }
+    }
+    @media (max-width: 576px) {
+      .wine-catalog-grid { grid-template-columns: 1fr; }
+    }
+    .wine-catalog-card {
+      background: var(--bg-card);
+      border: 1px solid var(--bg-glass-border);
+      border-radius: var(--radius-lg);
+      padding: 32px 24px;
+      text-align: center;
+      transition: transform var(--transition-normal), box-shadow var(--transition-normal);
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+    .wine-catalog-card:hover {
+      transform: translateY(-8px);
+      box-shadow: var(--shadow-card), var(--shadow-gold-glow);
+      border-color: var(--color-gold);
+    }
+    .catalog-img-wrapper {
+      height: 260px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin-bottom: 20px;
+    }
+    .catalog-img-wrapper img {
+      max-height: 100%;
+      object-fit: contain;
+      filter: drop-shadow(0 10px 15px rgba(0,0,0,0.6));
+    }
+  </style>
+</head>
+<body>
+
+  <!-- STICKY HEADER -->
+  <header class="site-header scrolled">
+    <div class="container nav-container">
+      <a href="index.html" class="brand-logo">
+        <svg class="logo-symbol" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+          <circle cx="12" cy="8" r="5"/>
+          <path d="M12 13V22"/>
+          <path d="M8 22H16"/>
+          <path d="M12 3L12 1"/>
+        </svg>
+        <span class="logo-text">THE SUSHA <span>WINES</span></span>
+      </a>
+
+      <ul class="nav-links">
+        <li><a href="index.html" class="nav-link">Home</a></li>
+        <li><a href="about.html" class="nav-link">Our Heritage</a></li>
+        <li><a href="collection.html" class="nav-link active">Reserve Collection</a></li>
+        <li><a href="tastings.html" class="nav-link">Book Tasting</a></li>
+        <li><a href="retailers.html" class="nav-link">Stockists</a></li>
+        <li><a href="mixology.html" class="nav-link">Mixology</a></li>
+        <li><a href="stories.html" class="nav-link">Journal</a></li>
+      </ul>
+
+      <div class="nav-actions">
+        <a href="tastings.html" class="btn btn-primary" style="padding: 10px 24px; font-size: 0.8rem;">Book Experience</a>
+      </div>
+    </div>
+  </header>
+
+  <!-- PAGE HERO -->
+  <section class="section-padding" style="padding-top: 160px; background: radial-gradient(circle at top, var(--color-bordeaux-mid) 0%, var(--bg-primary) 100%); text-align: center;">
+    <div class="container reveal">
+      <div class="section-tag" style="justify-content: center;">Portfolio Catalog</div>
+      <h1 class="section-title">The Reserve Collection</h1>
+      <p class="section-subtitle" style="margin: 0 auto;">Single-origin fruit and wild botanical fermentations crafted in limited small-batch allocations.</p>
+    </div>
+  </section>
+
+  <!-- CATALOG SECTION -->
+  <section class="section-padding">
+    <div class="container">
+      <!-- Filter Tabs -->
+      <div class="collection-tabs reveal">
+        <button class="collection-tab-btn active" data-filter="all">All Wines</button>
+        <button class="collection-tab-btn" data-filter="reserve">Grand Reserve</button>
+        <button class="collection-tab-btn" data-filter="botanical">Botanical Cuvées</button>
+        <button class="collection-tab-btn" data-filter="sparkler">Sparkling</button>
+      </div>
+
+      <!-- Catalog Grid -->
+      <div class="wine-catalog-grid">
+        <!-- Bottle 1 -->
+        <div class="wine-catalog-card reveal" data-category="reserve">
+          <div class="catalog-img-wrapper">
+            <img src="images/bottle_pomegranate.png" alt="Pomegranate Reserve">
+          </div>
+          <div>
+            <span style="color: var(--color-gold); font-size: 0.75rem; text-transform: uppercase; letter-spacing: 0.15em;">Grand Reserve</span>
+            <h3 style="font-size: 1.8rem; margin: 8px 0;">Pomegranate Reserve Cuvée</h3>
+            <p style="font-size: 0.85rem; margin-bottom: 16px;">Oak aged 14 months. Deep ruby color, rich tannins, cacao notes.</p>
+            <div style="font-family: var(--font-serif); font-size: 1.6rem; color: var(--color-gold); margin-bottom: 20px;">$42.00 USD</div>
+          </div>
+          <button class="btn btn-outline" style="width: 100%;" onclick="alert('Order Inquiry Sent for Pomegranate Reserve Cuvée!')">Order Allocation</button>
+        </div>
+
+        <!-- Bottle 2 -->
+        <div class="wine-catalog-card reveal reveal-delay-1" data-category="reserve">
+          <div class="catalog-img-wrapper">
+            <img src="images/bottle_jamun.png" alt="Wild Jamun Cuvée">
+          </div>
+          <div>
+            <span style="color: var(--color-gold); font-size: 0.75rem; text-transform: uppercase; letter-spacing: 0.15em;">Grand Reserve</span>
+            <h3 style="font-size: 1.8rem; margin: 8px 0;">Wild Jamun Vintage Cuvée</h3>
+            <p style="font-size: 0.85rem; margin-bottom: 16px;">Heritage wild jamun harvest. Royal violet hue, peppery spice finish.</p>
+            <div style="font-family: var(--font-serif); font-size: 1.6rem; color: var(--color-gold); margin-bottom: 20px;">$48.00 USD</div>
+          </div>
+          <button class="btn btn-outline" style="width: 100%;" onclick="alert('Order Inquiry Sent for Wild Jamun Vintage Cuvée!')">Order Allocation</button>
+        </div>
+
+        <!-- Bottle 3 -->
+        <div class="wine-catalog-card reveal reveal-delay-2" data-category="botanical">
+          <div class="catalog-img-wrapper">
+            <img src="images/bottle_pomegranate.png" alt="Golden Mahua Wine">
+          </div>
+          <div>
+            <span style="color: var(--color-gold); font-size: 0.75rem; text-transform: uppercase; letter-spacing: 0.15em;">Botanical Cuvée</span>
+            <h3 style="font-size: 1.8rem; margin: 8px 0;">Golden Mahua Blossom</h3>
+            <p style="font-size: 0.85rem; margin-bottom: 16px;">Wild forest blossom ferment. Wild honey warmth & jasmine aroma.</p>
+            <div style="font-family: var(--font-serif); font-size: 1.6rem; color: var(--color-gold); margin-bottom: 20px;">$38.00 USD</div>
+          </div>
+          <button class="btn btn-outline" style="width: 100%;" onclick="alert('Order Inquiry Sent for Golden Mahua Blossom!')">Order Allocation</button>
+        </div>
+
+        <!-- Bottle 4 -->
+        <div class="wine-catalog-card reveal" data-category="sparkler">
+          <div class="catalog-img-wrapper">
+            <img src="images/bottle_jamun.png" alt="Royal Strawberry Brut">
+          </div>
+          <div>
+            <span style="color: var(--color-gold); font-size: 0.75rem; text-transform: uppercase; letter-spacing: 0.15em;">Celebration Sparkler</span>
+            <h3 style="font-size: 1.8rem; margin: 8px 0;">Royal Strawberry Brut</h3>
+            <p style="font-size: 0.85rem; margin-bottom: 16px;">Traditional method effervescence. Crisp strawberry mousse & brioche.</p>
+            <div style="font-family: var(--font-serif); font-size: 1.6rem; color: var(--color-gold); margin-bottom: 20px;">$52.00 USD</div>
+          </div>
+          <button class="btn btn-outline" style="width: 100%;" onclick="alert('Order Inquiry Sent for Royal Strawberry Brut!')">Order Allocation</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-bottom">
+        <div>© 2026 The Susha Wines. All rights reserved.</div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+  <script src="js/filters.js"></script>
+</body>
+</html>
